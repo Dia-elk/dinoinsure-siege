@@ -1,0 +1,43 @@
+# User : souhail.elkeantaoui
+dn: CN=souhail.elkeantaoui,CN=Users,DC=dinoinsure,DC=lan
+objectClass: top
+objectClass: person
+objectClass: user
+cn: souhail.elkeantaoui
+sAMAccountName: souhail.elkeantaoui
+userPrincipalName: souhail.elkeantaoui@dinoinsure.lan
+givenName: SOUHAIL
+sn: ELKEANTAOUI
+department: IT
+mail: souhail@dinoinsure.lan
+userPassword: Souhail123456!
+
+
+# User : assia.elkeantaoui
+dn: CN=assia.elkeantaoui,CN=Users,DC=dinoinsure,DC=lan
+objectClass: top
+objectClass: person
+objectClass: user
+cn: assia.elkeantaoui
+sAMAccountName: assia.elkeantaoui
+userPrincipalName: assia.elkeantaoui@dinoinsure.lan
+givenName: ASSIA
+sn: ELKEANTAOUI
+department: RH
+mail: assia@dinoinsure.lan
+userPassword: Assia123456!
+
+
+# User : dia.elkeantaoui
+dn: CN=dia.elkeantaoui,CN=Users,DC=dinoinsure,DC=lan
+objectClass: top
+objectClass: person
+objectClass: user
+cn: dia.elkeantaoui
+sAMAccountName: dia.elkeantaoui
+userPrincipalName: dia.elkeantaoui@dinoinsure.lan
+givenName: DIAEDDINE
+sn: ELKEANTAOUI
+department: Admins
+mail: dia@dinoinsure.lan
+userPassword: Dia123456!

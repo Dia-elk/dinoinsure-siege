@@ -1,0 +1,19 @@
+$TTL 604800
+@   IN  SOA dns.dinoinsure.lan. admin.dinoinsure.lan. (
+            2         ; Serial
+            604800    ; Refresh
+            86400     ; Retry
+            2419200   ; Expire
+            604800 )  ; Negative TTL
+
+@       IN  NS      dns.dinoinsure.lan.
+
+dns         IN  A   192.168.40.20
+ad          IN  A   192.168.40.30
+intranet    IN  A   192.168.40.40
+
+; SRV records for Active Directory
+_ldap._tcp              IN SRV  0 100 389  ad.dinoinsure.lan.
+_kerberos._tcp          IN SRV  0 100 88   ad.dinoinsure.lan.
+_ldap._tcp.dc._msdcs    IN SRV  0 100 389  ad.dinoinsure.lan.
+_kerberos._tcp.dc._msdcs IN SRV  0 100 88  ad.dinoinsure.lan.

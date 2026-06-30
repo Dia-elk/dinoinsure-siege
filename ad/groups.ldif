@@ -1,0 +1,25 @@
+# Group: RH_team
+dn: CN=RH_team,CN=Users,DC=dinoinsure,DC=lan
+objectClass: top
+objectClass: group
+cn: RH_team
+sAMAccountName: RH_team
+member: CN=assia.elkeantaoui,CN=Users,DC=dinoinsure,DC=lan
+
+
+# Group: IT_team
+dn: CN:IT_team,CN=Users,DC=dinoinsure,DC=lan
+objectClass: top
+objectClass: group
+cn: IT_team
+sAMAccountName: IT_team
+member: CN=souhail.elkeantaoui,CN=Users,DC=dinoinsure,DC=lan
+
+# Group: Admins
+dn: CN:Admins,CN=Users,DC=dinoinsure,DC=lan
+objectClass: top
+objectClass: group
+cn: Admins
+sAMAccountName: Admins
+member: CN=dia.elkeantaoui,CN=Users,DC=dinoinsure,DC=lan
+
